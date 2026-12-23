@@ -49,7 +49,9 @@ The confidence score is a project-specific price-based heuristic rather than a v
 - [SQL materialized-summary scripts](materialized-summaries.sql) — team SQL for the block and owner summaries.
 - Workflow diagrams above are extracted directly from our original Tableau Prep project files.
 
-The full database, source datasets and packaged Tableau Prep flows are not included in this lightweight browser-upload package; the original project files are available separately. This was a team project; the property sales ETL was my primary responsibility, and the remaining components were a collaborative effort.
+The original packaged Tableau Prep workflows are available under [Releases](https://github.com/tchiluku/nyc-property-sales-analytics/releases/tag/v1.0). The full SQLite database is omitted due to its size.
+
+This was a team project; the property sales ETL was my primary responsibility, and the remaining components were a collaborative effort.
 
 ## What I learned
 
